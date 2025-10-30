@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "populator-mod",
+	"version": "${version}",
+	"name": "populator mod",
+	"description": "Populates your villages with dudes",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://github.com/Humpy123",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/populator-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.humpy123.populatormod.PopulatorMod"
+		],
+		"fabric-datagen": [
+			"net.humpy123.populatormod.PopulatorModDataGenerator"
+		],
+        "client": [
+          "net.humpy123.populatormod.PopulatorModClient"
+        ]
+	},
+	"mixins": [
+		"populator-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
